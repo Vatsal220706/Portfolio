@@ -1,0 +1,112 @@
+html{
+    scroll-behavior : smooth;
+}
+section {
+    min-height: 100vh;
+    scroll-margin-top: 80px;
+}
+body{
+    margin : 0px;
+    background: linear-gradient(110deg, #0F172A, #0c1e58, #0f3a95);
+    min-height : 100vh;
+    font-family :'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+header{
+    margin-right : 10px;
+}
+main{
+    margin : 20px;
+}
+
+.navbar{
+    box-shadow : 3px 3px 5px rgb(96, 181, 246);
+    margin: 5px 10px 5px 10px;
+}
+.navbar .nav-links{
+    width : 100%;
+    list-style-type: none;
+    display : flex;
+    justify-content : flex-end;
+    align-items : start;
+    /* background-color: rgb(50, 50, 50); */
+}
+.navbar a{
+    height : 100%;
+    text-decoration: none;
+    color : white;
+    display : flex;
+    align-items : center;
+    padding : 0 30px;
+
+}
+.navbar a:hover{
+    background-color: rgb(20, 7, 168);
+}
+.navbar li{
+    height : 50px;
+}
+#contact{
+    padding : 0px 35px 0px 0px;
+}
+.navbar li:first-child{
+    margin-right : auto;
+}
+
+.sidebar{
+    list-style: none;
+    position :fixed;
+    top : 0;
+    right : 0;
+    height : 100vh;
+    width : 250px;
+    z-index : 999;
+    box-shadow : 3px 3px 5px rgb(96, 181, 246);
+    backdrop-filter : blur(10px);
+    display : none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.sidebar li{
+    width : 100%;
+}
+
+.sidebar a{
+    width : 100%;
+}
+.menuButton{
+    display : none;
+}
+@media(max-width:825px){
+    .hideOnMobile{
+        display : none;
+    }
+    .menuButton{
+        display : block;
+    }
+}
+@media(max-width:400px){
+    .sidebar{
+        width: 100%;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
